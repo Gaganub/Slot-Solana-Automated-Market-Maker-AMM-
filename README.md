@@ -1,8 +1,7 @@
 <div align="center">
 
-<img src="public/logo.svg" alt="Slot AMM logo" width="88" />
 
-# Slot AMM
+# Slot - Automated Market Making (AMM) - Built on Solana Chain
 
 ### One price per slot. Zero MEV by design.
 
