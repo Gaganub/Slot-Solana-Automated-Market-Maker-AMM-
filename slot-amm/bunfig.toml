@@ -1,0 +1,3 @@
+[test]
+# Slot-clearing tests wait on real slot transitions — needs a long budget.
+timeout = 120000

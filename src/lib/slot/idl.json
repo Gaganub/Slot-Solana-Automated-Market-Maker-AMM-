@@ -1,0 +1,1290 @@
+{
+  "version": "0.1.0",
+  "name": "slot",
+  "address": "p19Q8aBBCZYdB25DXZ8PxoKWmsMPXtvMd9FYMZyrJ6E",
+  "instructions": [
+    {
+      "name": "initializePool",
+      "discriminator": [
+        95,
+        180,
+        10,
+        172,
+        84,
+        174,
+        232,
+        40
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "isMut": true,
+          "isSigner": true,
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "authority",
+          "isMut": false,
+          "isSigner": true,
+          "writable": false,
+          "signer": true
+        },
+        {
+          "name": "pool",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "tokenAMint",
+          "isMut": false,
+          "isSigner": false,
+          "writable": false,
+          "signer": false
+        },
+        {
+          "name": "tokenBMint",
+          "isMut": false,
+          "isSigner": false,
+          "writable": false,
+          "signer": false
+        },
+        {
+          "name": "tokenAVault",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "tokenBVault",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "lpMint",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "tokenProgram",
+          "isMut": false,
+          "isSigner": false,
+          "writable": false,
+          "signer": false
+        },
+        {
+          "name": "systemProgram",
+          "isMut": false,
+          "isSigner": false,
+          "writable": false,
+          "signer": false
+        }
+      ],
+      "args": [
+        {
+          "name": "feeNumerator",
+          "type": "u64"
+        },
+        {
+          "name": "feeDenominator",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "depositLiquidity",
+      "discriminator": [
+        245,
+        99,
+        59,
+        25,
+        151,
+        71,
+        233,
+        249
+      ],
+      "accounts": [
+        {
+          "name": "user",
+          "isMut": true,
+          "isSigner": true,
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "pool",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "lpMint",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "userTokenA",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "userTokenB",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "userLp",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "tokenAVault",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "tokenBVault",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "tokenProgram",
+          "isMut": false,
+          "isSigner": false,
+          "writable": false,
+          "signer": false
+        }
+      ],
+      "args": [
+        {
+          "name": "amountA",
+          "type": "u64"
+        },
+        {
+          "name": "amountB",
+          "type": "u64"
+        },
+        {
+          "name": "minLpMinted",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "withdrawLiquidity",
+      "discriminator": [
+        149,
+        158,
+        33,
+        185,
+        47,
+        243,
+        253,
+        31
+      ],
+      "accounts": [
+        {
+          "name": "user",
+          "isMut": true,
+          "isSigner": true,
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "pool",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "lpMint",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "userLp",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "userTokenA",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "userTokenB",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "tokenAVault",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "tokenBVault",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "tokenProgram",
+          "isMut": false,
+          "isSigner": false,
+          "writable": false,
+          "signer": false
+        }
+      ],
+      "args": [
+        {
+          "name": "lpBurn",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "placeOrder",
+      "discriminator": [
+        51,
+        194,
+        155,
+        175,
+        109,
+        130,
+        96,
+        106
+      ],
+      "accounts": [
+        {
+          "name": "user",
+          "isMut": true,
+          "isSigner": true,
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "pool",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "batch",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "order",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "userTokenIn",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "vaultIn",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "tokenProgram",
+          "isMut": false,
+          "isSigner": false,
+          "writable": false,
+          "signer": false
+        },
+        {
+          "name": "systemProgram",
+          "isMut": false,
+          "isSigner": false,
+          "writable": false,
+          "signer": false
+        }
+      ],
+      "args": [
+        {
+          "name": "isBuyB",
+          "type": "bool"
+        },
+        {
+          "name": "amountIn",
+          "type": "u64"
+        },
+        {
+          "name": "minAmountOut",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "clearSlotBatch",
+      "discriminator": [
+        92,
+        215,
+        33,
+        175,
+        87,
+        8,
+        210,
+        219
+      ],
+      "accounts": [
+        {
+          "name": "crank",
+          "isMut": true,
+          "isSigner": true,
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "pool",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "batch",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "claimTokens",
+      "discriminator": [
+        108,
+        216,
+        210,
+        231,
+        0,
+        212,
+        42,
+        64
+      ],
+      "accounts": [
+        {
+          "name": "user",
+          "isMut": true,
+          "isSigner": true,
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "pool",
+          "isMut": false,
+          "isSigner": false,
+          "writable": false,
+          "signer": false
+        },
+        {
+          "name": "batch",
+          "isMut": false,
+          "isSigner": false,
+          "writable": false,
+          "signer": false
+        },
+        {
+          "name": "order",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "userTokenOut",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "vaultOut",
+          "isMut": true,
+          "isSigner": false,
+          "writable": true,
+          "signer": false
+        },
+        {
+          "name": "tokenProgram",
+          "isMut": false,
+          "isSigner": false,
+          "writable": false,
+          "signer": false
+        }
+      ],
+      "args": []
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Pool",
+      "discriminator": [
+        241,
+        154,
+        109,
+        4,
+        17,
+        177,
+        109,
+        188
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "authority",
+            "type": "pubkey"
+          },
+          {
+            "name": "tokenAMint",
+            "type": "pubkey"
+          },
+          {
+            "name": "tokenBMint",
+            "type": "pubkey"
+          },
+          {
+            "name": "tokenAVault",
+            "type": "pubkey"
+          },
+          {
+            "name": "tokenBVault",
+            "type": "pubkey"
+          },
+          {
+            "name": "lpMint",
+            "type": "pubkey"
+          },
+          {
+            "name": "reserveA",
+            "type": "u64"
+          },
+          {
+            "name": "reserveB",
+            "type": "u64"
+          },
+          {
+            "name": "currentSlot",
+            "type": "u64"
+          },
+          {
+            "name": "feeNumerator",
+            "type": "u64"
+          },
+          {
+            "name": "feeDenominator",
+            "type": "u64"
+          },
+          {
+            "name": "feesA",
+            "type": "u64"
+          },
+          {
+            "name": "feesB",
+            "type": "u64"
+          },
+          {
+            "name": "lpSupply",
+            "type": "u64"
+          },
+          {
+            "name": "totalBatchesCleared",
+            "type": "u64"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "lpMintBump",
+            "type": "u8"
+          },
+          {
+            "name": "vaultABump",
+            "type": "u8"
+          },
+          {
+            "name": "vaultBBump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SlotBatch",
+      "discriminator": [
+        49,
+        164,
+        38,
+        30,
+        16,
+        35,
+        206,
+        155
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "pool",
+            "type": "pubkey"
+          },
+          {
+            "name": "slotNumber",
+            "type": "u64"
+          },
+          {
+            "name": "totalAIn",
+            "type": "u64"
+          },
+          {
+            "name": "totalBIn",
+            "type": "u64"
+          },
+          {
+            "name": "clearingPriceNumerator",
+            "type": "u128"
+          },
+          {
+            "name": "clearingPriceDenominator",
+            "type": "u128"
+          },
+          {
+            "name": "isCleared",
+            "type": "bool"
+          },
+          {
+            "name": "orderCount",
+            "type": "u32"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "UserOrder",
+      "discriminator": [
+        25,
+        180,
+        32,
+        86,
+        234,
+        56,
+        109,
+        0
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "user",
+            "type": "pubkey"
+          },
+          {
+            "name": "batch",
+            "type": "pubkey"
+          },
+          {
+            "name": "isBuyB",
+            "type": "bool"
+          },
+          {
+            "name": "amountIn",
+            "type": "u64"
+          },
+          {
+            "name": "minAmountOut",
+            "type": "u64"
+          },
+          {
+            "name": "claimed",
+            "type": "bool"
+          },
+          {
+            "name": "refunded",
+            "type": "bool"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "PoolInitialized",
+      "discriminator": [
+        100,
+        118,
+        173,
+        87,
+        12,
+        198,
+        254,
+        229
+      ],
+      "fields": [
+        {
+          "name": "pool",
+          "type": "pubkey"
+        },
+        {
+          "name": "tokenAMint",
+          "type": "pubkey"
+        },
+        {
+          "name": "tokenBMint",
+          "type": "pubkey"
+        },
+        {
+          "name": "feeNumerator",
+          "type": "u64"
+        },
+        {
+          "name": "feeDenominator",
+          "type": "u64"
+        },
+        {
+          "name": "slot",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "OrderPlaced",
+      "discriminator": [
+        96,
+        130,
+        204,
+        234,
+        169,
+        219,
+        216,
+        227
+      ],
+      "fields": [
+        {
+          "name": "pool",
+          "type": "pubkey"
+        },
+        {
+          "name": "batch",
+          "type": "pubkey"
+        },
+        {
+          "name": "user",
+          "type": "pubkey"
+        },
+        {
+          "name": "slot",
+          "type": "u64"
+        },
+        {
+          "name": "isBuyB",
+          "type": "bool"
+        },
+        {
+          "name": "amountIn",
+          "type": "u64"
+        },
+        {
+          "name": "minAmountOut",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "BatchCleared",
+      "discriminator": [
+        8,
+        207,
+        38,
+        149,
+        136,
+        1,
+        85,
+        160
+      ],
+      "fields": [
+        {
+          "name": "pool",
+          "type": "pubkey"
+        },
+        {
+          "name": "batch",
+          "type": "pubkey"
+        },
+        {
+          "name": "slot",
+          "type": "u64"
+        },
+        {
+          "name": "priceNumerator",
+          "type": "u128"
+        },
+        {
+          "name": "priceDenominator",
+          "type": "u128"
+        },
+        {
+          "name": "netAToPool",
+          "type": "u64"
+        },
+        {
+          "name": "netBFromPool",
+          "type": "u64"
+        },
+        {
+          "name": "side",
+          "type": "u8"
+        }
+      ]
+    },
+    {
+      "name": "TokensClaimed",
+      "discriminator": [
+        25,
+        128,
+        244,
+        55,
+        241,
+        136,
+        200,
+        91
+      ],
+      "fields": [
+        {
+          "name": "batch",
+          "type": "pubkey"
+        },
+        {
+          "name": "user",
+          "type": "pubkey"
+        },
+        {
+          "name": "isBuyB",
+          "type": "bool"
+        },
+        {
+          "name": "amountIn",
+          "type": "u64"
+        },
+        {
+          "name": "amountOut",
+          "type": "u64"
+        },
+        {
+          "name": "priceNumerator",
+          "type": "u128"
+        },
+        {
+          "name": "priceDenominator",
+          "type": "u128"
+        }
+      ]
+    },
+    {
+      "name": "OrderRefunded",
+      "discriminator": [
+        120,
+        155,
+        10,
+        169,
+        7,
+        98,
+        202,
+        187
+      ],
+      "fields": [
+        {
+          "name": "batch",
+          "type": "pubkey"
+        },
+        {
+          "name": "user",
+          "type": "pubkey"
+        },
+        {
+          "name": "amountIn",
+          "type": "u64"
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "BatchStillActive",
+      "msg": "Batch is still accumulating — clear_slot_batch may only run after the slot ends"
+    },
+    {
+      "code": 6001,
+      "name": "BatchAlreadyCleared",
+      "msg": "Batch has already been cleared"
+    },
+    {
+      "code": 6002,
+      "name": "BatchNotCleared",
+      "msg": "Batch has not been cleared yet — tokens cannot be claimed"
+    },
+    {
+      "code": 6003,
+      "name": "AlreadyClaimed",
+      "msg": "Order has already been claimed or refunded"
+    },
+    {
+      "code": 6004,
+      "name": "OrderBatchMismatch",
+      "msg": "Order does not belong to the provided batch"
+    },
+    {
+      "code": 6005,
+      "name": "OrderUserMismatch",
+      "msg": "Order does not belong to the signer"
+    },
+    {
+      "code": 6006,
+      "name": "SlippageExceeded",
+      "msg": "The uniform clearing price violated the order's min_amount_out — refunded"
+    },
+    {
+      "code": 6007,
+      "name": "InvalidFee",
+      "msg": "Fee must satisfy 0 < fee_numerator < fee_denominator <= 100000"
+    },
+    {
+      "code": 6008,
+      "name": "ZeroAmount",
+      "msg": "amount_in must be greater than zero"
+    },
+    {
+      "code": 6009,
+      "name": "Overflow",
+      "msg": "Mathematical overflow"
+    },
+    {
+      "code": 6010,
+      "name": "DivisionByZero",
+      "msg": "Division by zero — clearing price denominator is zero"
+    },
+    {
+      "code": 6011,
+      "name": "InvalidDirection",
+      "msg": "Provided input vault does not match the requested trade direction"
+    },
+    {
+      "code": 6012,
+      "name": "InsufficientLiquidity",
+      "msg": "Insufficient pool reserves to absorb the net imbalance"
+    },
+    {
+      "code": 6013,
+      "name": "InvalidLiquidityAmount",
+      "msg": "Liquidity deposit must contain both tokens"
+    },
+    {
+      "code": 6014,
+      "name": "LiquiditySlippageExceeded",
+      "msg": "Slippage tolerance exceeded on liquidity deposit"
+    },
+    {
+      "code": 6015,
+      "name": "LiquidityError",
+      "msg": "LP supply underflow / uninitialized liquidity"
+    },
+    {
+      "code": 6016,
+      "name": "DustPayout",
+      "msg": "Arithmetic floor division produced a zero payout for a non-zero order"
+    }
+  ],
+  "types": [
+    {
+      "name": "Pool",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "authority",
+            "type": "pubkey"
+          },
+          {
+            "name": "tokenAMint",
+            "type": "pubkey"
+          },
+          {
+            "name": "tokenBMint",
+            "type": "pubkey"
+          },
+          {
+            "name": "tokenAVault",
+            "type": "pubkey"
+          },
+          {
+            "name": "tokenBVault",
+            "type": "pubkey"
+          },
+          {
+            "name": "lpMint",
+            "type": "pubkey"
+          },
+          {
+            "name": "reserveA",
+            "type": "u64"
+          },
+          {
+            "name": "reserveB",
+            "type": "u64"
+          },
+          {
+            "name": "currentSlot",
+            "type": "u64"
+          },
+          {
+            "name": "feeNumerator",
+            "type": "u64"
+          },
+          {
+            "name": "feeDenominator",
+            "type": "u64"
+          },
+          {
+            "name": "feesA",
+            "type": "u64"
+          },
+          {
+            "name": "feesB",
+            "type": "u64"
+          },
+          {
+            "name": "lpSupply",
+            "type": "u64"
+          },
+          {
+            "name": "totalBatchesCleared",
+            "type": "u64"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "lpMintBump",
+            "type": "u8"
+          },
+          {
+            "name": "vaultABump",
+            "type": "u8"
+          },
+          {
+            "name": "vaultBBump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SlotBatch",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "pool",
+            "type": "pubkey"
+          },
+          {
+            "name": "slotNumber",
+            "type": "u64"
+          },
+          {
+            "name": "totalAIn",
+            "type": "u64"
+          },
+          {
+            "name": "totalBIn",
+            "type": "u64"
+          },
+          {
+            "name": "clearingPriceNumerator",
+            "type": "u128"
+          },
+          {
+            "name": "clearingPriceDenominator",
+            "type": "u128"
+          },
+          {
+            "name": "isCleared",
+            "type": "bool"
+          },
+          {
+            "name": "orderCount",
+            "type": "u32"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "UserOrder",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "user",
+            "type": "pubkey"
+          },
+          {
+            "name": "batch",
+            "type": "pubkey"
+          },
+          {
+            "name": "isBuyB",
+            "type": "bool"
+          },
+          {
+            "name": "amountIn",
+            "type": "u64"
+          },
+          {
+            "name": "minAmountOut",
+            "type": "u64"
+          },
+          {
+            "name": "claimed",
+            "type": "bool"
+          },
+          {
+            "name": "refunded",
+            "type": "bool"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PoolInitialized",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "pool",
+            "type": "pubkey"
+          },
+          {
+            "name": "tokenAMint",
+            "type": "pubkey"
+          },
+          {
+            "name": "tokenBMint",
+            "type": "pubkey"
+          },
+          {
+            "name": "feeNumerator",
+            "type": "u64"
+          },
+          {
+            "name": "feeDenominator",
+            "type": "u64"
+          },
+          {
+            "name": "slot",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "OrderPlaced",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "pool",
+            "type": "pubkey"
+          },
+          {
+            "name": "batch",
+            "type": "pubkey"
+          },
+          {
+            "name": "user",
+            "type": "pubkey"
+          },
+          {
+            "name": "slot",
+            "type": "u64"
+          },
+          {
+            "name": "isBuyB",
+            "type": "bool"
+          },
+          {
+            "name": "amountIn",
+            "type": "u64"
+          },
+          {
+            "name": "minAmountOut",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "BatchCleared",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "pool",
+            "type": "pubkey"
+          },
+          {
+            "name": "batch",
+            "type": "pubkey"
+          },
+          {
+            "name": "slot",
+            "type": "u64"
+          },
+          {
+            "name": "priceNumerator",
+            "type": "u128"
+          },
+          {
+            "name": "priceDenominator",
+            "type": "u128"
+          },
+          {
+            "name": "netAToPool",
+            "type": "u64"
+          },
+          {
+            "name": "netBFromPool",
+            "type": "u64"
+          },
+          {
+            "name": "side",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TokensClaimed",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "batch",
+            "type": "pubkey"
+          },
+          {
+            "name": "user",
+            "type": "pubkey"
+          },
+          {
+            "name": "isBuyB",
+            "type": "bool"
+          },
+          {
+            "name": "amountIn",
+            "type": "u64"
+          },
+          {
+            "name": "amountOut",
+            "type": "u64"
+          },
+          {
+            "name": "priceNumerator",
+            "type": "u128"
+          },
+          {
+            "name": "priceDenominator",
+            "type": "u128"
+          }
+        ]
+      }
+    },
+    {
+      "name": "OrderRefunded",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "batch",
+            "type": "pubkey"
+          },
+          {
+            "name": "user",
+            "type": "pubkey"
+          },
+          {
+            "name": "amountIn",
+            "type": "u64"
+          }
+        ]
+      }
+    }
+  ],
+  "metadata": {
+    "address": "p19Q8aBBCZYdB25DXZ8PxoKWmsMPXtvMd9FYMZyrJ6E"
+  }
+}
